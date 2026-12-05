@@ -9,6 +9,8 @@
 }
 
 .pp-now-playing {
+	/* Obsidian shows a tooltip for every aria-label; the controls need none. */
+	--no-tooltip: true;
 	display: flex;
 	align-items: center;
 	gap: 6px;

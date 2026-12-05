@@ -201,7 +201,6 @@ class NowPlayingBar {
 		const play = (this.playBtn = bar.createDiv("clickable-icon pp-np-play"));
 		setIcon(play, this.ctrl.playing ? "pause" : "play");
 		play.setAttribute("aria-label", "Play or pause");
-		play.setAttribute("title", "Play or pause");
 		play.addEventListener("click", () => this.ctrl.toggle());
 		this.mkSkip(bar, "+5s", "Skip forward 5 seconds", 5);
 
@@ -233,12 +232,10 @@ class NowPlayingBar {
 		this.rateEl = right.createDiv("clickable-icon pp-np-rate");
 		this.rateEl.textContent = `${this.ctrl.playbackRate}x`;
 		this.rateEl.setAttribute("aria-label", "Playback speed");
-		this.rateEl.setAttribute("title", "Playback speed");
 		this.rateEl.addEventListener("click", () => this.cycleRate());
 		const close = right.createDiv("clickable-icon pp-np-close");
 		setIcon(close, "x");
 		close.setAttribute("aria-label", "Close player");
-		close.setAttribute("title", "Close player");
 		close.addEventListener("click", () => {
 			this.ctrl.clearNote(this.ctrl.notePath);
 			this.hide();
@@ -270,7 +267,6 @@ class NowPlayingBar {
 		if (!file) return;
 		el.setText(file.basename);
 		el.setAttribute("aria-label", `Go to ${file.basename}`);
-		el.setAttribute("title", `Go to ${file.basename}`);
 	}
 
 	/**
@@ -331,7 +327,6 @@ class NowPlayingBar {
 		const btn = parent.createDiv("clickable-icon pp-np-skip");
 		btn.textContent = label;
 		btn.setAttribute("aria-label", title);
-		btn.setAttribute("title", title);
 		btn.addEventListener("click", () => this.ctrl.seekBy(delta));
 	}
 
