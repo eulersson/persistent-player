@@ -105,14 +105,7 @@
 	padding: 2px 4px;
 }
 
-.pp-np-close {
-	opacity: 0;
-	transition: opacity 0.1s ease;
-}
-
 .pp-np-close svg { width: 14px; height: 14px; }
-
-.pp-now-playing:hover .pp-np-close { opacity: 1; }
 
 /* The status bar is faded out over the bar (Minimal's focus mode) but still on
    top: let clicks through to the bar's controls instead. */
@@ -133,6 +126,3 @@ body.pp-status-bar-under .status-bar { pointer-events: none; }
 .is-mobile .pp-np-track { height: 4px; }
 .is-mobile .pp-np-play svg,
 .is-mobile .pp-np-close svg { width: 18px; height: 18px; }
-
-/* No hover on touch screens, so the close button must always be visible. */
-.is-mobile .pp-np-close { opacity: 1; }
